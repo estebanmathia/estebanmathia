@@ -155,9 +155,9 @@ Esteban MATHIA - [esteban.mathia@supinfo.com](mailto:esteban.mathia@supinfo.com)
 
 Added the `Fri 15 Sep 2023`
 
-Last update on Wed Dec 16 2026
+Last update on Fri Dec 18 2026
 
-Debugging the matrix... one bug at a time. 🐛
+Exploring the binary jungle and making it user-friendly. 🌐🌿
 
 <img src="https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg" />
 
