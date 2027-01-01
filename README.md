@@ -155,10 +155,10 @@ Esteban MATHIA - [esteban.mathia@supinfo.com](mailto:esteban.mathia@supinfo.com)
 
 Added the `Fri 15 Sep 2023`
 
-Last update on Thu Dec 31 2026
+Last update on Fri Jan 01 2027
 
-🎉 Happy New Year's Eve! 🎉
-Dancing with algorithms in the rhythm of innovation. 💃🕺📈
+🎉 Happy New Year's Day! 🎉🎉 Happy new year! 🎉
+Exploring the binary jungle and making it user-friendly. 🌐🌿
 
 <img src="https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg" />
 
